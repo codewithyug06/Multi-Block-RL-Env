@@ -104,13 +104,11 @@ We do not report a single accuracy number here, because the learning curve tells
 
 ### Before RL: The SFT Baseline
 
-<p align="center"><img src="./sft.jpeg" alt="SFT Learning Curve" style="max-width: 600px; width: 100%; border-radius: 8px; border: 1px solid #333; margin: 10px 0;"></p>
 
 Before reinforcement learning, we ran a supervised fine-tuning pass on Llama 3.2 3B. The model learned what a good response looks like — the right format, the right structure. What it had not yet learned was how to actually earn reward when the environment does not accept shortcuts.
 
 ### During RL: The Curve
 
-<p align="center"><img src="./rl.jpeg" alt="RL Reward Curve" style="max-width: 600px; width: 100%; border-radius: 8px; border: 1px solid #333; margin: 10px 0;"></p>
 
 Three things stand out in the graph.
 
