@@ -132,6 +132,6 @@ We built Multi-Block-Env to teach a small AI model how to think carefully. In th
 
 ---
 
-*The environment is open at [https://huggingface.co/spaces/Pravin-raj/multi-block](https://huggingface.co/spaces/Pravin-raj/multi-block). The code is at [https://github.com/Pravin-raj-03/multi-block-env](https://github.com/Pravin-raj-03/multi-block-env).*
+*The environment is open at [https://huggingface.co/spaces/Pravin-raj/multi-block](https://huggingface.co/spaces/Pravin-raj/multi-block). The code is at [[https://github.com/Pravin-raj-03/multi-block-env](https://github.com/Pravin-raj-03/multi-block-env](https://github.com/codewithyug06/Multi-Block-RL-Env)).*
 
 *Team Evangelion — Meta-PyTorch Hackathon 2026*
