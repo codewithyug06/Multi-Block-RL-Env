@@ -1,7 +1,5 @@
 
 
-<p align="center"><img src="./EVANGELION-4-26-2026.png" alt="Team Evangelion Art" style="max-width: 100%; border-radius: 8px; margin-bottom: 20px;"></p>
-
 # Multi-Block Environment: Teaching Models How to Think
 
 [![Meta PyTorch Hackathon](https://img.shields.io/badge/Meta-PyTorch_Hackathon_2026-blue.svg)](https://pytorch.org/)
