@@ -1,4 +1,3 @@
-<p align="center"><img src="./EVANGELION-4-26-2026.png" alt="Team Evangelion Art" style="max-width: 100%; border-radius: 8px; margin-bottom: 20px;"></p>
 
 # Teaching How to Think Instead of What to Think
 ## How Team Evangelion Built a Multi-Block Environment to Maximize Cognitive Throughput in Llama 3.2
@@ -9,7 +8,6 @@
 
 ## Teaching a Small Brain to Think Big
 
-<img src="./brain_throughput.png" alt="Cognitive Throughput" width="250" align="right" style="margin-left: 20px; margin-bottom: 20px; border-radius: 8px;">
 
 Think of a smaller AI model (like Llama 3.2 3B) as a student with a lot of potential but limited working memory. 
 
@@ -31,7 +29,6 @@ That is what we built.
 
 ## What Multi-Block-Env Is
 
-<img src="./chaos.png" alt="Bringing Order to Chaos" width="250" align="right" style="margin-left: 20px; margin-bottom: 20px; border-radius: 8px;">
 
 Multi-Block-Env is our custom training environment built using Meta's OpenEnv framework. Think of it as a virtual obstacle course for AI. 
 
@@ -47,7 +44,6 @@ To understand why our system is special, we first have to look at how normal AI 
 
 ### The Traditional Approach
 
-![Traditional RL Environment Architecture](./image%20copy.png)
 
 Normally, a training environment is just a single, isolated room. If you want to train an AI to write code, you put it in the "coding room." If you want it to do math, you put it in the "math room." 
 
@@ -55,7 +51,6 @@ The problem is that the AI never has to switch gears. It gets too comfortable. B
 
 ### Our Multi-Block Architecture
 
-![Multi-Block-Env Architecture: A long-horizon environment orchestrated by a task planner across N composable blocks in a single episode](./Long-horizon%20(1).png)
 
 We rebuilt the environment so the AI has to travel through multiple different "rooms" to solve a single problem. 
 
@@ -75,7 +70,6 @@ We rebuilt the environment so the AI has to travel through multiple different "r
 
 ## The Problem: The Reward Hacking Wars
 
-<img src="./aitous.png" alt="Reward Hacking Wars" width="250" align="right" style="margin-left: 20px; margin-bottom: 20px; border-radius: 8px;">
 
 We want to be honest about the problems we faced, because fixing them is what made our project so strong.
 
